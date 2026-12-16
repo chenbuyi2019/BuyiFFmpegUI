@@ -1,0 +1,5 @@
+jpg
+# 使用 -qscale:v 参数（2-31，越小质量越好）
+-qscale:v 2
+# 修改图片尺寸比例
+-vf "scale=iw*0.75:ih*0.75"
